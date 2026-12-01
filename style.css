@@ -2,10 +2,10 @@
 
 }
 .sec-1 {
-    background-image: url(https://assets.nflxext.com/ffe/siteui/vlv3/26b49bdf-9cd6-4414-aef6-c4e30cab8f78/web/NG-en-20261123-TRIFECTA-perspective_018bf425-e50e-49c8-8bd4-f6948524a615_large.jpg);
+    background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url(https://assets.nflxext.com/ffe/siteui/vlv3/26b49bdf-9cd6-4414-aef6-c4e30cab8f78/web/NG-en-20261123-TRIFECTA-perspective_018bf425-e50e-49c8-8bd4-f6948524a615_large.jpg);
     background-size: cover;
     background-position: center;
-    
+    width: 100%;
 }
 .sec-1 nav{
     display: flex;
@@ -33,11 +33,13 @@
     text-align:center;
     padding: 150px 400px;
     font-family: sans-serif;
+    line-height: 1;
 }
 .sec-1 .Text-1 h1 {
     color: white;
     font-size: 60px;
     font-weight:700;
+    margin-bottom: 20px;
 }
 .sec-1 .Text-1 h2 {
     color: white;
@@ -45,5 +47,41 @@
 }
 .sec-1 .Text-1 p {
     color: white;
-    font-size: 12px;
+    font-size: 16px;
+    font-weight: 400;
+}
+.sec-1 .Text-1 div{
+   display: flex;
+   gap: 10px;
+   padding-left: 40px;
+}
+.sec-1 .Text-1 input{
+    width: 400px;
+    height: 40px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    padding-left: 10px;
+    background-color: transparent;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 5px;
+}
+.sec-1 .Text-1 button{
+    background-color:#e50914;
+    color: white;
+    border: 1px solid #e50914;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: 600;
+    font-family:  sans-serif;
+    padding-left: 20px;
+    padding-right: 20px;
+    width: 200px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    
 }
