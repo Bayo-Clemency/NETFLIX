@@ -1,11 +1,15 @@
 *{
-
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
 }
 .sec-1 {
     background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url(https://assets.nflxext.com/ffe/siteui/vlv3/26b49bdf-9cd6-4414-aef6-c4e30cab8f78/web/NG-en-20261123-TRIFECTA-perspective_018bf425-e50e-49c8-8bd4-f6948524a615_large.jpg);
     background-size: cover;
     background-position: center;
     width: 100%;
+    height: 100vh;
 }
 .sec-1 nav{
     display: flex;
@@ -31,19 +35,23 @@
 }
 .sec-1 .Text-1{
     text-align:center;
-    padding: 150px 400px;
+    padding: 200px 400px;
     font-family: sans-serif;
     line-height: 1;
 }
 .sec-1 .Text-1 h1 {
     color: white;
-    font-size: 60px;
+    font-size: 55px;
     font-weight:700;
     margin-bottom: 20px;
+    padding-bottom: 20px;
+    line-height: 1.2;
+    
 }
 .sec-1 .Text-1 h2 {
     color: white;
     font-size: 20px;
+    padding-bottom: 40px;
 }
 .sec-1 .Text-1 p {
     color: white;
@@ -53,11 +61,12 @@
 .sec-1 .Text-1 div{
    display: flex;
    gap: 10px;
-   padding-left: 40px;
+   padding-left: 70px;
+    padding-top: 20px;
 }
 .sec-1 .Text-1 input{
-    width: 400px;
-    height: 40px;
+    width: 350px;
+    height: 55px;
     border-radius: 5px;
     border: 1px solid gray;
     padding-left: 10px;
@@ -86,50 +95,125 @@
     
 }
 
-xx
+
 
 .trending-section {
-    padding: 30px;
-    background: #080808;
-    color: white;
+  position: relative;
+  background: #000;
+  padding: 60px 0;
+  margin-top: 50px;
 }
 
-.trending-section h2 {
-    font-size: 22px;
-    margin-bottom: 25px;
+.trending-section::before {
+  content: "";
+  position: absolute;
+
+  width: 120%;
+  height: 150px;
+
+  top: -90px;
+  left: -120px;
+
+  border-radius: 100%;
+  border-top: 5px solid transparent;
+
+  background:
+    linear-gradient(#000, #000) padding-box,
+    linear-gradient(
+      90deg,
+      #e50914,
+      #44102a,
+      #0e0e4a,
+      #380a23
+    ) border-box;
+
+  pointer-events: none;
 }
 
 .trending-container {
-    display: flex;
-    gap: 35px;
-    overflow-x: auto;
-    padding: 10px 15px 20px;
+  max-width: 1530px;
+  margin: auto;
+  padding: 0 30px;
+  position: relative;
+}
+
+.trending-container h2 {
+  color: white;
+  font-size: 30px;
+}
+
+
+.trending {
+  background: #000;
+  padding: 40px 70px;
+  color: white;
+}
+
+.trending h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.carousel-wrapper {
+  position: relative;
+}
+
+.carousel {
+  display: flex;
+  gap: 55px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  padding: 10px 0 25px;
+}
+
+.carousel::-webkit-scrollbar {
+  display: none;
 }
 
 .movie-card {
-    position: relative;
-    flex: 0 0 175px;
-    height: 245px;
+  position: relative;
+  flex: 0 0 225px;
 }
 
 .movie-card img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    border-radius: 10px;
+  width: 100%;
+  height: 315px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
 }
 
 .rank {
-    position: absolute;
-    left: -15px;
-    bottom: -5px;
-    z-index: 2;
+  position: absolute;
+  bottom: -5px;
+  left: -20px;
 
-    font-size: 90px;
-    font-weight: 900;
-    line-height: 1;
+  font-size: 120px;
+  font-weight: 800;
+  line-height: 1;
 
-    color: black;
-    -webkit-text-stroke: 2px white;
+  color: black;
+  -webkit-text-stroke: 2px white;
+  paint-order: stroke fill;
+  z-index: 2;
 }
+
+.next {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+
+  background: #222;
+  color: white;
+  border: none;
+  border-radius: 12px;
+
+  width: 45px;
+  height: 150px;
+  font-size: 40px;
+  cursor: pointer;
+}
+
 
