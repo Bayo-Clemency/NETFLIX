@@ -145,7 +145,7 @@
 
 .trending {
   background: #000;
-  padding: 40px 70px;
+  padding: 40px 150px;
   color: white;
 }
 
@@ -214,5 +214,115 @@
   font-size: 40px;
   cursor: pointer;
 }
+ .join-card{
+  display: flex;
+  justify-content: space-evenly;
+  gap: 20px;
+  font-family: sans-serif;
+ }
+ .join-card .card-1{
+  width: 300px;
+  height: 250px;
+  background-color: #1c1a34;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: left;
+ }
+ .join-card .card-2{
+   width: 300px;
+  height: 250px;
+  background-color: #1c1a34;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: left;
+ }
+ .join-card .card-3{
+   width: 300px;
+  height: 250px;
+  background-color: #1c1a34;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: left;
+ }
+ .join-card .card-4{
+   width: 300px;
+  height: 250px;
+  background-color: #1c1a34;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: left;
+ }
+ .join-card h2{
+  font-size: 22px;
+  font-weight: 600;
+ }
+ 
+ .join-card p{
+  font-size: 16px;
+  font-weight: 400;
+ }
+
+
+
+body {
+    background: black;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.faq-section {
+    max-width: 1600px;
+    margin: 20px auto;
+    padding: 20px 150px;
+}
+
+.faq-section h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.faq-item {
+    background: #2d2d2d;
+    margin-bottom: 10px;
+}
+
+.faq-item summary {
+    padding: 20px;
+    font-size: 24px;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+/* Plus icon */
+.faq-item summary::after {
+    content: "+";
+    font-size: 45px;
+    font-weight: 200;
+}
+
+
+.faq-item details[open] summary::after {
+    content: "×";
+}
+
+.faq-item p {
+    padding: 25px 30px;
+    font-size: 22px;
+    line-height: 1.5;
+    border-top: 2px solid black;
+}
+
+.faq-item:hover {
+    background: #414141;
+}
+
 
 
