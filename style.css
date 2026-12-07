@@ -323,6 +323,85 @@ body {
 .faq-item:hover {
     background: #414141;
 }
-
-
-
+.sec-3 {
+    text-align:center;
+    padding: 20px 200px;
+    font-family: sans-serif;
+    line-height: 1;
+}
+.sec-3  p {
+    color: white;
+    font-size: 16px;
+    font-weight: 400;
+    padding-right: 100px;
+}
+.sec-3 div{
+   display: flex;
+   gap: 10px;
+   padding-left: 100px;
+    padding-top: 20px;
+}
+.sec-3 input{
+    width: 600px;
+    height: 55px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    padding-left: 10px;
+    background-color: transparent;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 5px;
+}
+.sec-3 button{
+    background-color:#e50914;
+    color:  white;
+    border: 1px solid #e50914;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: 600;
+    font-family:  sans-serif;
+    padding-left: 20px;
+    padding-right: 20px;
+    width: 200px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    
+}
+footer {
+    background-color: #000;
+    color: gray;  
+    padding: 40px 150px;
+    font-family: sans-serif;
+}
+.footer-container .footer-links{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 50px 0;
+}
+.footer-links a{
+  color: gray;
+  font-size: 14px;
+  line-height: 1.5;
+}
+footer p a {
+    color: gray;
+    font-family: sans-serif;
+}
+footer button{
+    color: white;  
+    padding: 5px 10px;
+    font-family: sans-serif;
+    background-color: transparent;
+    border: 1px solid gray;
+    border-radius: 5px;
+    margin-bottom: 50px;
+}
+.footer-container .para-2{
+  font-size: 12px;
+  margin-top: 40px;
+}
